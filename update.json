@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-live-shell/main/TvLive.apk.b64?v=13",
-  "notes": "关列表后横幅时钟弹约1秒确认当前台；启动Logo矢量重绘更清晰；频道列表滚动更顺；换台优先最快线路并学习延迟；设置新增网络诊断；优质精选更严，只留央视卫视地方优质高清。",
-  "sha256": "fa07e7dde0cba439588f098984b822db4cf71b8491f71f4da0748e038ea6aadb"
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-live-shell/main/TvLive.apk.b64?v=14",
+  "notes": "修复时钟框不包住文字；线路只留优质线路，低质量线路剔除，换台最多自动试4条线路不再无限切换，失败线路冷却跳过；横幅分辨率完整显示；频道表加状态点说明（绿可播/黄检测中/灰不可播）。",
+  "sha256": "6f898c35087341756d79fdd21927f3bf2637f9c1caf7e18a2503dcdd1188fb66"
 }
