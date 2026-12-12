@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-live-shell/main/TvLive.apk.b64?v=12",
-  "notes": "关闭频道列表不再弹出横幅时钟；有新版打开软件自动弹窗提醒；导入直播源可手机扫码输入同步到电视；打开软件显示Logo和正在加载中；新增优质精选，只留央视卫视地方优质高清台（设置可关）；横幅台标与列表共用缓存。",
-  "sha256": "0c0818b062f2321c3daf54d2bcbd16095bff9236b17bf3cee99cd5b2def94540"
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-live-shell/main/TvLive.apk.b64?v=13",
+  "notes": "关列表后横幅时钟弹约1秒确认当前台；启动Logo矢量重绘更清晰；频道列表滚动更顺；换台优先最快线路并学习延迟；设置新增网络诊断；优质精选更严，只留央视卫视地方优质高清。",
+  "sha256": "fa07e7dde0cba439588f098984b822db4cf71b8491f71f4da0748e038ea6aadb"
 }
