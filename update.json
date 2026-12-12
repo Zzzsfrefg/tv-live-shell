@@ -1,7 +1,7 @@
 {
   "versionCode": 11,
   "versionName": "1.10",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-live-shell/main/TvLive.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-live-shell/main/TvLive.apk.b64?v=11",
   "notes": "修复更新弹窗看不到按钮：说明改为可滚动，「立即更新 / 以后再说」按钮固定在卡片底部始终可见；关于、汇总等所有弹窗同理，长文字不再把按钮挤出屏幕。",
   "sha256": "928da57e3698633b51776fbe92845894f143c0fd3f180c414cbdbebc13913ee3"
 }
